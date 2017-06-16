@@ -1,4 +1,4 @@
-**=========== Contributiors ===========**
+# Contributiors
 
 **Project Management:**  Jeremy Barzas
 
@@ -6,7 +6,7 @@
 
 **Art:**  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
-**=========== Individual Contribution ===========**
+# Individual Contribution
 
 **Jeremy Barzas:** Source code, Unity Integration
 
