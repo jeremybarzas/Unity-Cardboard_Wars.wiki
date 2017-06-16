@@ -1,19 +1,19 @@
-**Welcome to the CardboardWars wiki!**
+**=========== Contribution Type ===========**
 
-Project Manager:  Jeremy Barzas
+**Project Management:**  Jeremy Barzas
 
-Programmers:  Jeremy Barzas, Conner Stack
+**Programming: ** Jeremy Barzas, Conner Stack
 
-Artists:  Cassidy Hendrix, Chase Larroque, Tyler Dugas
+**Art:**  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
 **=========== Individual Contribution ===========**
 
-Jeremy Barzas: Source code, Unity Integration
+**Jeremy Barzas:** Source code, Unity Integration
 
-Conner Stack:  Source code, Unity Integration
+**Conner Stack:**  Source code, Unity Integration
 
-Chase Larroque:  UI, Modeling, Unity Integration
+**Chase Larroque:**  UI, Modeling, Unity Integration
 
-Tyler Dugas:  Animation, Unity Integration 
+**Tyler Dugas:**  Animation, Unity Integration 
 
-Cassidy Hendrix: Textures, Modeling, Unity Integration
+**Cassidy Hendrix:** Textures, Modeling, Unity Integration
