@@ -8,4 +8,5 @@ Multiplayer consists of a 2 player horizontal splitscreen game. In this mode the
 ## Comments and features
 * there are no boundaries or invisible walls at the edge of the map. **If you fall off or flip over, win conditions can never be met.**
 * there is a fire rate of around 1 second in between shots. Use this gap in your opponent's attack to reposition and engage.
+* the cannon will rotate with the camera a certain amount before you have to rotate the actual tank.
 * any controls for the game can be found (aside from the wiki page) in the controls section of the start and pause menu.
