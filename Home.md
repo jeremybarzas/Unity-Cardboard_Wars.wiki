@@ -6,7 +6,9 @@ Programmers:  Jeremy Barzas, Conner Stack
 
 Artists:  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
-UI:  Chase Larroque
+**=========== Individual Contribution ===========**
+
+Chase Larroque:  UI, Modeling
 
 Animation:  Tyler Dugas
 
