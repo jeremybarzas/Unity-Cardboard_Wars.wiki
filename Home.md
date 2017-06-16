@@ -7,8 +7,11 @@ Programmers:  Jeremy Barzas, Conner Stack
 Artists:  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
 UI:  Chase Larroque
+
 Animation:  Tyler Dugas
+
 Textures:   Cassidy Hendrix
+
 Modeling:  Chase Larroque, Cassidy Hendrix
 
 
