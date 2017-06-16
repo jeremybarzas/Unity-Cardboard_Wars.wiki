@@ -18,6 +18,10 @@ Left Click
 
 Right Click
 
+### Lock Cursor
+
+Space
+
 ## GamePad Controls
 
 ### Movement
