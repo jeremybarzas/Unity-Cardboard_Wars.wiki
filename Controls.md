@@ -18,6 +18,10 @@ Left Click
 
 Right Click
 
+### Pause Game
+
+Escape Key
+
 ### Lock Cursor
 
 Space
