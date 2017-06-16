@@ -1,4 +1,4 @@
-**=========== Contribution Type ===========**
+**=========== Contributiors ===========**
 
 **Project Management:**  Jeremy Barzas
 
