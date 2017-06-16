@@ -1,7 +1,6 @@
 **Welcome to the CardboardWars wiki!**
 
 Project Manager:
-
 -Jeremy Barzas
 
 Programmers:
