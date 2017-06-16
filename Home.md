@@ -12,8 +12,8 @@
 
 **Conner Stack:**  Source code, Unity Integration
 
-**Chase Larroque:**  UI, Modeling, Unity Integration
+**Chase Larroque:**  UI, Concept Art, Modeling, Unity Integration
 
-**Tyler Dugas:**  Animation, Unity Integration 
+**Tyler Dugas:**   Animation, Rigging, Concept Art, Modeling, Unity Integration 
 
 **Cassidy Hendrix:** Textures, Modeling, Unity Integration
