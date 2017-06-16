@@ -8,12 +8,12 @@ Artists:  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
 **=========== Individual Contribution ===========**
 
-Chase Larroque:  UI, Modeling
+Jeremy Barzas: Source code, Unity Integration
 
-Animation:  Tyler Dugas
+Conner Stack:  Source code, Unity Integration
 
-Textures:   Cassidy Hendrix
+Chase Larroque:  UI, Modeling, Unity Integration
 
-Modeling:  Chase Larroque, Cassidy Hendrix
+Tyler Dugas:  Animation, Unity Integration 
 
-
+Cassidy Hendrix: Textures, Modeling, Unity Integration
