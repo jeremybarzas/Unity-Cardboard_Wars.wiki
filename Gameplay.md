@@ -1,10 +1,9 @@
 **Controls**
-Controls for the game are as follows:
-Look to controls option in the game menu
+
 
 
 **Single Player Gameplay**
-Single Player gameplay consists of the player character looking for a predetermined amount of dummy tanks in the game and inflicting 100 points of damage (10 hits). Player character can use either the keyboard and mouse or a gamepad in this mode. Best used to practice aiming and movement controls, and literally nothing else.
+Single Player gameplay consists of the player character looking for a dummy tank named player2 in the game and inflicting 100 points of damage (10 hits). Player character can use either the keyboard and mouse or a gamepad in this mode. Best used to practice aiming and movement controls. Should you fall off the map or flip over, you break the game and win conditions can never be met.
 
 
 **Multiplayer Gameplay**
