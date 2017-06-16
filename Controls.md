@@ -1,37 +1,37 @@
 # Controls
 
-##Keyboard Controls
+## Keyboard Controls
 
-###Movement
+### Movement
 
 W, A, S, D Keys
 
-###Aiming
+### Aiming
 
 Mouse
 
-###Zoom
+### Zoom
 
 Left Click
 
-###Firing
+### Firing
 
 Right Click
 
-##GamePad Controls
+## GamePad Controls
 
-###Movement
+### Movement
 
 Left Joystick
 
-###Aiming
+### Aiming
 
 Right Joystick
 
-###Zoom
+### Zoom
 
 Left Bumper
 
-###Firing
+### Firing
 
 Right Bumper
