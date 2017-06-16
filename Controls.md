@@ -1,12 +1,12 @@
 # Controls
 
-## Keyboard Controls
+## Keyboard/Mouse Controls
 
 ### Movement
 
 W, A, S, D Keys
 
-### Aiming
+### Aim
 
 Mouse
 
@@ -14,7 +14,7 @@ Mouse
 
 Left Click
 
-### Firing
+### Shoot
 
 Right Click
 
@@ -24,7 +24,7 @@ Right Click
 
 Left Joystick
 
-### Aiming
+### Aim
 
 Right Joystick
 
@@ -32,6 +32,6 @@ Right Joystick
 
 Left Bumper
 
-### Firing
+### Shoot
 
 Right Bumper
