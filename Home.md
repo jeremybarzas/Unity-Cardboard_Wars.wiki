@@ -1,17 +1,9 @@
 **Welcome to the CardboardWars wiki!**
 
-Project Manager:
--Jeremy Barzas
+Project Manager: Jeremy Barzas
 
-Programmers:
+Programmers: Jeremy Barzas, Conner Stack
 
- -Jeremy Barzas
- -Conner Stack
-
-Artists:
-
- -Cassidy Hendrix
- -Chase Larroque
- -Tyler Dugas
+Artists: Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
 
