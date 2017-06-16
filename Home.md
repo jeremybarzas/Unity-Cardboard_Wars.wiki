@@ -2,7 +2,7 @@
 
 **Project Management:**  Jeremy Barzas
 
-**Programming: ** Jeremy Barzas, Conner Stack
+**Programming:** Jeremy Barzas, Conner Stack
 
 **Art:**  Cassidy Hendrix, Chase Larroque, Tyler Dugas
 
