@@ -9,13 +9,4 @@ Single Player gameplay consists of the player character looking for a dummy tank
 **Multiplayer Gameplay**
 Multiplayer consists of a 2 player horizontal splitscreen game. In this mode the top player uses the mouse and keyboard and the bottom player uses the gamepad. Objective for this mode is to try to land 10 shots on your opponent in which point you'll win. Should you fall off the map, you break the game and win conditions can never be met.
 
-
-# Comments
-
-
-# 
-
-
-
-
-## 
+## Comments
